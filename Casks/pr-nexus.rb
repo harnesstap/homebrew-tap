@@ -1,6 +1,6 @@
 cask "pr-nexus" do
-  version "0.8.0"
-  sha256 "6701dd48aff4735762410ebdd6be6025060204b7c660d39de366be6d5e624113"
+  version "0.9.0"
+  sha256 "810e1fa7ae1be8987aa4ed0d6789da608aca854b30f187dcba40d1854177e2c5"
 
   url "https://github.com/harnesstap/pr-nexus/releases/download/v#{version}/PR-Nexus_#{version}_aarch64.dmg"
   name "PR Nexus"
