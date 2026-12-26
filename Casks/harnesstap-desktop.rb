@@ -1,9 +1,9 @@
 cask "harnesstap-desktop" do
   arch arm: "aarch64", intel: "x64"
 
-  version "1.6.3"
-  sha256 arm:   "84b66a6310590d2dd04b1d6318b747cc261fad1f9bd2095b98abc9369435fa20",
-         intel: "9c5297f9ea63327691dc2173c3b8b967d26325cefb675ccc7efb48e4ac23c66d"
+  version "2.0.0"
+  sha256 arm:   "0b0fdb1954cfaa9100b85f16bf70a4829805cb17b632aad0f6cee4eb9df77ce9",
+         intel: "84651d09abcbfbe6e12f9beaf40ef3895320bfc223466b20b20f1825c0c4363e"
 
   url "https://github.com/harnesstap/harnesstap/releases/download/v#{version}/HarnessTap_#{version}_#{arch}.dmg"
   name "HarnessTap"

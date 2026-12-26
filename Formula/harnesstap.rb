@@ -1,8 +1,8 @@
 class Harnesstap < Formula
   desc "Agent harness configuration toolkit for Claude Code, Codex, Cursor and more"
   homepage "https://harnesstap.com"
-  url "https://registry.npmjs.org/harnesstap/-/harnesstap-1.6.3.tgz"
-  sha256 "4368356fa1fe1e2ffaec9f610fefefd141fd2aad8fd9f2e59ad2c233aa8ce6fe"
+  url "https://registry.npmjs.org/harnesstap/-/harnesstap-2.0.0.tgz"
+  sha256 "5ce189fea7ff0badec6b1c643db67dec0f362901036f280ab43ca134bb5d5770"
   license "Apache-2.0"
 
   livecheck do
@@ -25,7 +25,7 @@ class Harnesstap < Formula
     ENV["HARNESSTAP_TELEMETRY"] = "0"
     ENV["HARNESSTAP_SKIP_UPDATE_CHECK"] = "1"
     assert_match version.to_s, shell_output("#{bin}/harnesstap --version")
-    # `status` opens the SQLite library, so this proves better-sqlite3 built for this Node.
+    # `status` opens the SQLite library, so this proves the native binary runs.
     assert_match "PROJECT", shell_output("#{bin}/ht status")
     assert_path_exists testpath/".harnesstap/harnesstap.db"
   end
