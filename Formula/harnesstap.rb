@@ -1,8 +1,8 @@
 class Harnesstap < Formula
   desc "Agent harness configuration toolkit for Claude Code, Codex, Cursor and more"
   homepage "https://harnesstap.com"
-  url "https://registry.npmjs.org/harnesstap/-/harnesstap-2.0.0.tgz"
-  sha256 "5ce189fea7ff0badec6b1c643db67dec0f362901036f280ab43ca134bb5d5770"
+  url "https://registry.npmjs.org/harnesstap/-/harnesstap-2.0.1.tgz"
+  sha256 "b6eddb3b9af956f013a6016c4515d6b9ea3fbd59f18d4f37ef020df56147af88"
   license "Apache-2.0"
 
   livecheck do

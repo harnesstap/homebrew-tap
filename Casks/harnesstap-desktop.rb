@@ -1,9 +1,9 @@
 cask "harnesstap-desktop" do
   arch arm: "aarch64", intel: "x64"
 
-  version "2.0.0"
-  sha256 arm:   "0b0fdb1954cfaa9100b85f16bf70a4829805cb17b632aad0f6cee4eb9df77ce9",
-         intel: "84651d09abcbfbe6e12f9beaf40ef3895320bfc223466b20b20f1825c0c4363e"
+  version "2.0.1"
+  sha256 arm:   "697ececa97fcd781cdabe15eb486119e94a99c0cf93824b55ffc61ae0e792aa7",
+         intel: "e6a63a66f9184982a44b03c464fb4b91aa7aee0f586aa7a18bdabb22781a9a79"
 
   url "https://github.com/harnesstap/harnesstap/releases/download/v#{version}/HarnessTap_#{version}_#{arch}.dmg"
   name "HarnessTap"
@@ -15,6 +15,7 @@ cask "harnesstap-desktop" do
     strategy :github_latest
   end
 
+  auto_updates true
   depends_on :macos
 
   app "HarnessTap.app"
